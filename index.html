@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sala de guion</title>
+<meta name="claude:search" content="Software de escritura de guiones para series y películas, parecido a Final Draft. Se prepara la biblia, personajes, vestuario, moodboard, árbol genealógico, locaciones, estructura de temporada y capítulo y escaleta, y se escribe el guion paginado con un subguion de ideas al lado. Hojas blancas Courier con barra rosa. Exporta PDF, Final Draft y Fountain.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Courier+Prime:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head><body>
+<claude-header id="top">
+  <button class="proj" data-a="projects" id="btnproj">Sala de guion</button>
+  <span id="save" role="status"></span><i class="sp"></i>
+  <button data-a="install" id="btninst" hidden>Instalar</button>
+  <button data-a="save" id="btnsave" title="Ctrl o Cmd + S" hidden>Guardar</button>
+  <button data-a="export">Exportar</button>
+  <button data-a="import">Importar</button>
+  <button data-a="settings">Ajustes</button>
+</claude-header>
+
+<div id="body"><nav id="nav" aria-label="Secciones"></nav><main id="main" tabindex="-1"><p class="load">Abriendo tus proyectos…</p></main></div>
+<dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>
+<input type="file" id="fimg" accept="image/*" multiple hidden><input type="file" id="fdoc" accept=".fdx,.fountain,.txt,.json,.xml" hidden>
+<script src="js/core.js"></script><script src="js/editor.js"></script><script src="js/store.js"></script><script src="js/sample.js"></script><script src="js/app.js"></script>
+</body></html>
